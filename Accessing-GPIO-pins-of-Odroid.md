@@ -12,3 +12,6 @@ cat /sys/class/gpio/gpio29/value
 
 4)output on GPIO#29          
 echo out > /sys/class/gpio/gpio29/direction
+
+
+foe example:http://odroid.com/dokuwiki/doku.php?id=en:xu3_enhancement_gpio30
