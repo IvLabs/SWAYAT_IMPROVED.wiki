@@ -14,4 +14,4 @@ cat /sys/class/gpio/gpio29/value
 echo out > /sys/class/gpio/gpio29/direction
 
 
-foe example:http://odroid.com/dokuwiki/doku.php?id=en:xu3_enhancement_gpio30
+for example:http://odroid.com/dokuwiki/doku.php?id=en:xu3_enhancement_gpio30
