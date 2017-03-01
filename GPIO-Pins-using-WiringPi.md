@@ -1,4 +1,4 @@
-### Follow these commands to install the 
+### Follow these commands to install the WiringPi library of Odroid-xcu4
 >> git clone https://github.com/hardkernel/wiringPi
 >> cd wiringPi
 >> ./build
@@ -11,6 +11,6 @@
 // Run : sudo ./<created excute file name>
 
 ### Following are the resources:
-http://odroid.com/dokuwiki/doku.php?id=en:odroid-xu4
-http://odroid.com/dokuwiki/doku.php?id=en:tinkering_kit_light_level_meter_with_driver
+http://odroid.com/dokuwiki/doku.php?id=en:odroid-xu4  
+http://odroid.com/dokuwiki/doku.php?id=en:tinkering_kit_light_level_meter_with_driver  
 http://odroid.com/dokuwiki/doku.php?id=en:xu3_hardware_gpio
