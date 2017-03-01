@@ -5,6 +5,7 @@
 
 
 ### GPIO Pins according to WiringPi Library:
+![](https://github.com/IVLABS/SWAYAT_IMPROVED/blob/master/circuit/gpio_wiringPi.JPG)
 
 ### To compile and run the codes:
 // Compile : gcc -o <create excute file name> <source file name> -lwiringPi -lwiringPiDev -lpthread
