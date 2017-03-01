@@ -1,7 +1,7 @@
 ### Follow these commands to install the WiringPi library of Odroid-xcu4
->> git clone https://github.com/hardkernel/wiringPi
->> cd wiringPi
->> ./build
+ $ git clone https://github.com/hardkernel/wiringPi  
+ $ cd wiringPi  
+ $ ./build  
 
 
 ### GPIO Pins according to WiringPi Library:
