@@ -8,8 +8,8 @@
 ![](https://github.com/IVLABS/SWAYAT_IMPROVED/blob/master/circuit/gpio_wiringPi.JPG)
 
 ### To compile and run the codes:
-// Compile : gcc -o <create excute file name> <source file name> -lwiringPi -lwiringPiDev -lpthread  
-// Run : sudo .//<created excute file name>
+// Compile : gcc -o 'create excute file name' 'source file name' -lwiringPi -lwiringPiDev -lpthread  
+// Run : sudo ./'created excute file name'
 
 ### Following are the resources:
 http://odroid.com/dokuwiki/doku.php?id=en:odroid-xu4  
